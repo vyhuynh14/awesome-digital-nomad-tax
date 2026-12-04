@@ -64,6 +64,7 @@
 - [Tax Residency Certificate Guide](https://nomadtaxguide.com/blog/tax-residency-certificate-guide/) - How to get a TRC in 12+ countries
 
 ### Other Tools
+- [LLCformation.cc](https://llcformation.cc/llc-cost-calculator) - Free 50-state US LLC & C-corp 1-year and 5-year fee calculator for non-US digital nomads (CC BY 4.0 open data)
 - [Nomad List](https://nomadlist.com) - City comparison for digital nomads
 - [SafetyWing Tax Calculator](https://safetywing.com/nomad-tax) - Basic tax comparison
 - [Wise](https://wise.com) - Multi-currency business account
